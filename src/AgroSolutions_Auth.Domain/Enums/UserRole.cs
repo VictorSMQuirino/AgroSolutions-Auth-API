@@ -1,0 +1,7 @@
+﻿namespace AgroSolutions_Auth.Domain.Enums;
+
+public enum UserRole
+{
+	Admin = 1,
+	Common = 2
+}

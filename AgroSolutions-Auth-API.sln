@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 18
-VisualStudioVersion = 18.1.11312.151 d18.0
+VisualStudioVersion = 18.1.11312.151
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "01 - App", "01 - App", "{647D3545-7482-4A76-A376-FB68F8738786}"
 EndProject
@@ -15,6 +15,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "03 - Items", "03 - Items", 
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AgroSolutions_Auth.Domain", "src\AgroSolutions_Auth.Domain\AgroSolutions_Auth.Domain.csproj", "{D3BE2C68-F1FF-40E4-BC26-473C4629EA06}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AgroSolutions_Auth.Infrastructure", "src\AgroSolutions_Auth.Infrastructure\AgroSolutions_Auth.Infrastructure.csproj", "{F87BF7F5-4D1E-433B-86C8-96BEEBDE22D1}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -25,12 +27,17 @@ Global
 		{D3BE2C68-F1FF-40E4-BC26-473C4629EA06}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D3BE2C68-F1FF-40E4-BC26-473C4629EA06}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{D3BE2C68-F1FF-40E4-BC26-473C4629EA06}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F87BF7F5-4D1E-433B-86C8-96BEEBDE22D1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F87BF7F5-4D1E-433B-86C8-96BEEBDE22D1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F87BF7F5-4D1E-433B-86C8-96BEEBDE22D1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F87BF7F5-4D1E-433B-86C8-96BEEBDE22D1}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{D3BE2C68-F1FF-40E4-BC26-473C4629EA06} = {647D3545-7482-4A76-A376-FB68F8738786}
+		{F87BF7F5-4D1E-433B-86C8-96BEEBDE22D1} = {647D3545-7482-4A76-A376-FB68F8738786}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {FF540A3C-704A-4D30-B459-EE0E37AAFC35}
