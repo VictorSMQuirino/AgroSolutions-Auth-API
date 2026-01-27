@@ -14,11 +14,11 @@ public class DatabaseSeeder
 	private readonly IPasswordService _passwordService;
 	private readonly AdminUserSettings _adminUserSettings;
 
-	public DatabaseSeeder(AgroSolutionsAuthDbContext context, IPasswordService passwordService, IOptions<AdminUserSettings> adminUserSettings)
+	public DatabaseSeeder(AgroSolutionsAuthDbContext context, IPasswordService passwordService, AdminUserSettings adminUserSettings)
 	{
 		_context = context;
 		_passwordService = passwordService;
-		_adminUserSettings = adminUserSettings.Value;
+		_adminUserSettings = adminUserSettings;
 	}
 
 	public async Task SeedAsync(IConfiguration configuration)

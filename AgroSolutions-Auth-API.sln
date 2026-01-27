@@ -19,6 +19,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AgroSolutions_Auth.Infrastr
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AgroSolutions_Auth.Application", "src\AgroSolutions_Auth.Application\AgroSolutions_Auth.Application.csproj", "{02D49B17-ADE0-4B56-B824-E1402A473902}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AgroSolutions_Auth.API", "src\AgroSolutions_Auth.API\AgroSolutions_Auth.API.csproj", "{EBFFB94A-5EFE-4B12-BEA6-B5D1947554E3}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -37,6 +39,10 @@ Global
 		{02D49B17-ADE0-4B56-B824-E1402A473902}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{02D49B17-ADE0-4B56-B824-E1402A473902}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{02D49B17-ADE0-4B56-B824-E1402A473902}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EBFFB94A-5EFE-4B12-BEA6-B5D1947554E3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EBFFB94A-5EFE-4B12-BEA6-B5D1947554E3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EBFFB94A-5EFE-4B12-BEA6-B5D1947554E3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EBFFB94A-5EFE-4B12-BEA6-B5D1947554E3}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -45,6 +51,7 @@ Global
 		{D3BE2C68-F1FF-40E4-BC26-473C4629EA06} = {647D3545-7482-4A76-A376-FB68F8738786}
 		{F87BF7F5-4D1E-433B-86C8-96BEEBDE22D1} = {647D3545-7482-4A76-A376-FB68F8738786}
 		{02D49B17-ADE0-4B56-B824-E1402A473902} = {647D3545-7482-4A76-A376-FB68F8738786}
+		{EBFFB94A-5EFE-4B12-BEA6-B5D1947554E3} = {647D3545-7482-4A76-A376-FB68F8738786}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {FF540A3C-704A-4D30-B459-EE0E37AAFC35}
