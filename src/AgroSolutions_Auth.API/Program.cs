@@ -13,11 +13,13 @@ builder.Services.AddSwaggerGen();
 builder.Services.AddProblemDetails();
 builder.Services.AddExceptionHandler<ExceptionHandlingMiddleware>();
 
+builder.Services.ConfigureAuthentication(builder.Configuration);
+builder.Services.ConfigureOpenTelemetry(builder.Environment.ApplicationName);
+builder.Services.ConfigureSwagger();
+
 builder.Services.AddApiServices();
 builder.Services.AddApplicationServices();
 builder.Services.AddInfrastructureServices(builder.Configuration);
-
-builder.Services.ConfigureSwagger();
 
 var app = builder.Build();
 
@@ -32,9 +34,11 @@ if (app.Environment.IsDevelopment())
 app.UseMiddleware<LoggingMiddleware>();
 
 app.UseAuthentication();
+app.UseAuthorization();
 
 app.UseHttpsRedirection();
 
 app.MapApiEndpoints();
+app.MapPrometheusScrapingEndpoint();
 
 await app.RunAsync();

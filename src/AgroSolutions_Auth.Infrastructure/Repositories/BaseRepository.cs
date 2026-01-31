@@ -11,10 +11,10 @@ public abstract class BaseRepository<T> : IBaseRepository<T> where T : BaseEntit
     private readonly AgroSolutionsAuthDbContext _context;
     private readonly DbSet<T> _dbSet;
 
-    protected BaseRepository(AgroSolutionsAuthDbContext context, DbSet<T> dbSet)
+    protected BaseRepository(AgroSolutionsAuthDbContext context)
     {
         _context = context;
-        _dbSet = dbSet;
+        _dbSet = _context.Set<T>();
     }
 
 	public async Task CreateAsync(T entity)
