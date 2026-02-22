@@ -5,6 +5,7 @@
         <Nullable>enable</Nullable>
         <ImplicitUsings>enable</ImplicitUsings>
         <UserSecretsId>758dc948-2b2e-4eab-a499-2012d509890b</UserSecretsId>
+        <DockerDefaultTargetOS>Linux</DockerDefaultTargetOS>
     </PropertyGroup>
 
     <ItemGroup>
@@ -25,6 +26,12 @@
       <ProjectReference Include="..\AgroSolutions_Auth.Application\AgroSolutions_Auth.Application.csproj" />
       <ProjectReference Include="..\AgroSolutions_Auth.Domain\AgroSolutions_Auth.Domain.csproj" />
       <ProjectReference Include="..\AgroSolutions_Auth.Infrastructure\AgroSolutions_Auth.Infrastructure.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <Content Include="..\..\.dockerignore">
+        <Link>.dockerignore</Link>
+      </Content>
     </ItemGroup>
 
 </Project>
