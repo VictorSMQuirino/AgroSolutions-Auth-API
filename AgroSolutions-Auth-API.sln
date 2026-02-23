@@ -12,6 +12,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "03 - Items", "03 - Items", 
 		.gitignore = .gitignore
 		README.md = README.md
 		.dockerignore = .dockerignore
+		pipelines\CI-pipeline.yml = pipelines\CI-pipeline.yml
 	EndProjectSection
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AgroSolutions_Auth.Domain", "src\AgroSolutions_Auth.Domain\AgroSolutions_Auth.Domain.csproj", "{D3BE2C68-F1FF-40E4-BC26-473C4629EA06}"
