@@ -23,6 +23,8 @@ builder.Services.AddInfrastructureServices(builder.Configuration);
 
 var app = builder.Build();
 
+app.UseExceptionHandler();
+
 await SeedConfig.SeedDatabase(app.Services, app.Configuration);
 
 if (app.Environment.IsDevelopment())
