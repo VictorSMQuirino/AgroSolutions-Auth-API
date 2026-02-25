@@ -1,0 +1,33 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: agrosolutions-auth-api
+
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: agrosolutions-auth-api
+  template:
+    metadata:
+      labels:
+        app: agrosolutions-auth-api
+    spec:
+      containers:
+        - name: agrosolutions-auth-api
+          image: agrosolutions-auth-api:latest
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 8080
+          envFrom:
+            - configMapRef:
+                name: agrosolutions-auth-api-config
+            - secretRef:
+                name: agrosolutions-auth-api-secrets
+          resources:
+            requests:
+              cpu: "10m"
+              memory: "128Mi"
+            limits:
+              cpu: "100m"
+              memory: "256Mi"

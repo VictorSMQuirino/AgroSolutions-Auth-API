@@ -25,6 +25,29 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AgroSolutions_Auth.API", "s
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AgroSolutions_Auth.Tests", "tests\AgroSolutions_Auth.Tests\AgroSolutions_Auth.Tests.csproj", "{EC9D35B3-7696-4215-9E65-E5DB07A73E0C}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "k8s", "k8s", "{3D03BBEA-A23A-43B0-BCDE-4FDE75B437FD}"
+	ProjectSection(SolutionItems) = preProject
+		k8s\deployment.yaml = k8s\deployment.yaml
+		k8s\configMap.yaml = k8s\configMap.yaml
+		k8s\hpa.yaml = k8s\hpa.yaml
+		k8s\secrets.example.yaml = k8s\secrets.example.yaml
+		k8s\secrets.yaml = k8s\secrets.yaml
+		k8s\service.yaml = k8s\service.yaml
+		k8s\kustomization.yaml = k8s\kustomization.yaml
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "rabbitmq", "rabbitmq", "{A78B8030-3B8D-47CA-BB10-CD3BA1734A4F}"
+	ProjectSection(SolutionItems) = preProject
+		k8s\RabbitMQ\rabbitmq.yaml = k8s\RabbitMQ\rabbitmq.yaml
+		k8s\RabbitMQ\kustomization.yaml = k8s\RabbitMQ\kustomization.yaml
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "postgresql", "postgresql", "{91DEC5F0-C8B3-4851-94F0-917CA59070C6}"
+	ProjectSection(SolutionItems) = preProject
+		k8s\PostgreSQL\postgresql.yaml = k8s\PostgreSQL\postgresql.yaml
+		k8s\PostgreSQL\kustomization.yaml = k8s\PostgreSQL\kustomization.yaml
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -61,6 +84,9 @@ Global
 		{02D49B17-ADE0-4B56-B824-E1402A473902} = {647D3545-7482-4A76-A376-FB68F8738786}
 		{EBFFB94A-5EFE-4B12-BEA6-B5D1947554E3} = {647D3545-7482-4A76-A376-FB68F8738786}
 		{EC9D35B3-7696-4215-9E65-E5DB07A73E0C} = {CCE0653F-45AE-43CB-A9C7-93FCD4049C70}
+		{3D03BBEA-A23A-43B0-BCDE-4FDE75B437FD} = {E8B30AC8-15B4-487D-AA36-592F357F474B}
+		{A78B8030-3B8D-47CA-BB10-CD3BA1734A4F} = {3D03BBEA-A23A-43B0-BCDE-4FDE75B437FD}
+		{91DEC5F0-C8B3-4851-94F0-917CA59070C6} = {3D03BBEA-A23A-43B0-BCDE-4FDE75B437FD}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {FF540A3C-704A-4D30-B459-EE0E37AAFC35}
