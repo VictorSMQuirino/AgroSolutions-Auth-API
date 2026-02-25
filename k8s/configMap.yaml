@@ -4,6 +4,6 @@ metadata:
   name: agrosolutions-auth-api-config
 data:
   #Jwt
-  Jwt__Issuer: "CloudGames"
-  Jwt__Audience: "FIAP"
+  Jwt__Issuer: "FIAP"
+  Jwt__Audience: "AgroSolution"
   Jwt__ExpireMinutes: "30"
