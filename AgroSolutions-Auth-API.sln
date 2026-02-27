@@ -48,6 +48,16 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "postgresql", "postgresql", 
 		k8s\PostgreSQL\kustomization.yaml = k8s\PostgreSQL\kustomization.yaml
 	EndProjectSection
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "apm", "apm", "{DDCBB334-EA2D-4D6F-B742-121A77548FA1}"
+	ProjectSection(SolutionItems) = preProject
+		k8s\apm\grafana.yaml = k8s\apm\grafana.yaml
+		k8s\apm\kustomization.yaml = k8s\apm\kustomization.yaml
+		k8s\apm\monitoring-configs.yaml = k8s\apm\monitoring-configs.yaml
+		k8s\apm\prometheus.yaml = k8s\apm\prometheus.yaml
+		k8s\apm\loki.yaml = k8s\apm\loki.yaml
+		k8s\apm\promtail.yaml = k8s\apm\promtail.yaml
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -87,6 +97,7 @@ Global
 		{3D03BBEA-A23A-43B0-BCDE-4FDE75B437FD} = {E8B30AC8-15B4-487D-AA36-592F357F474B}
 		{A78B8030-3B8D-47CA-BB10-CD3BA1734A4F} = {3D03BBEA-A23A-43B0-BCDE-4FDE75B437FD}
 		{91DEC5F0-C8B3-4851-94F0-917CA59070C6} = {3D03BBEA-A23A-43B0-BCDE-4FDE75B437FD}
+		{DDCBB334-EA2D-4D6F-B742-121A77548FA1} = {3D03BBEA-A23A-43B0-BCDE-4FDE75B437FD}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {FF540A3C-704A-4D30-B459-EE0E37AAFC35}

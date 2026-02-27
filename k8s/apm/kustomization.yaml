@@ -5,3 +5,5 @@ resources:
   - monitoring-configs.yaml
   - prometheus.yaml
   - grafana.yaml
+  - loki.yaml
+  - promtail.yaml
